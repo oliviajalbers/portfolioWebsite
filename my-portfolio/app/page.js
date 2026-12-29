@@ -39,10 +39,12 @@ export default function Home() {
       <div id="aboutMe" className="scroll-mt-24">
         <h2 className="text-xl text-gray-400 tracking-wide font-heading">About Me</h2>
         <p className="text-base text-gray-500 tracking-wide">
-          Motivated and results-driven Software Engineer at Oracle, working on the Service Automation Development team within Cloud Operations. With a background in Chemical 
-          Engineering, I bring a strong analytical mindset and a passion for solving complex problems through technology. Experienced in Python, JavaScript, Java, SQL, and C++, 
-          with a strong interest in applying AI to build intelligent, data driven solutions. Seeking to grow as a full stack developer while deepening expertise in AI and 
-          modern technologies.
+          Results-driven Software Engineer with experience in frontend and backend 
+          development, test automation, and cloud operations. Skilled in Python, JavaScript, 
+          TypeScript, Java, SQL, and C++. Brings a background in both software development 
+          and chemical engineering, combining technical knowledge with strong analytical and 
+          problem-solving skills. Interested in growing as a full stack developer while 
+          expanding expertise in AI and emerging technologies.
         </p>
       </div>
       <br></br>
